@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito - Help Me Clothes</title>
+    <link rel="stylesheet" href="css/carrito.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Tu carrito</h1>
+        <a href="estilos.html" class="back-btn">⬅ Seguir comprando</a>
+    </header>
+
+    <section class="cart-container">
+        <div id="cartItems"></div>
+
+        <div class="cart-summary">
+            <h3>Total a pagar:</h3>
+            <p id="totalPrice" class="total-price">S/ 0.00</p>
+            <button class="checkout-btn">Finalizar compra</button>
+        </div>
+    </section>
+
+    <div id="toast" class="toast">Producto eliminado</div>
+
+    <div id="purchasePopup" class="popup">
+        <div class="popup-content">
+            <h2>¡Gracias por su compra!</h2>
+            <p>Su pedido está en camino</p>
+            <button onclick="closePurchasePopup()" class="close-popup-btn">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="js/carrito.js"></script>
+</body>
+
+</html>
